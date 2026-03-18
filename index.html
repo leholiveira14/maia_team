@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodrigo Maia Team – CT de Artes Marciais</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Vercel Analytics -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="images/logo.png" alt="Rodrigo Maia Team" onerror="this.style.display='none'" />
+        <span>Rodrigo Maia Team</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#horarios">Horários</a></li>
+        <li><a href="#professores">Professores</a></li>
+        <li><a href="#graduacoes">Graduações</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#videos">Vídeos</a></li>
+        <li><a href="#trofeis">Troféis</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="images/hero_bg.jpg" alt="Rodrigo Maia Team" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img src="images/logo.png" alt="Logo" class="hero-logo" onerror="this.style.display='none'" />
+      </div>
+      <h1>RODRIGO MAIA TEAM</h1>
+      <p class="hero-sub">Muay Thai · Box · Kick Boxing · MMA · Jiu-Jitsu</p>
+      <p class="hero-tagline">Tempo Ruim O Tempo Todo</p>
+      <div class="hero-btns">
+        <a href="https://api.whatsapp.com/send?phone=5511982050051&text=O%20CT%20Rodrigo%20Maia%20Team%20agradece%20o%20contato.%20Assim%20que%20possível%20retornaremos%20o%20contato.%20" target="_blank" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Fale Conosco
+        </a>
+        <a href="#modalidades" class="btn btn-outline">Conheça o CT</a>
+      </div>
+    </div>
+    <a href="#modalidades" class="hero-scroll">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ===================== MODALIDADES ===================== -->
+  <section id="modalidades" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">O que treinamos</span>
+        <h2>Modalidades</h2>
+        <p>Cinco modalidades para todos os níveis – do iniciante ao competidor</p>
+      </div>
+      <div class="modalidades-grid">
+
+        <div class="modal-card">
+          <div class="modal-icon">
+            <img src="images/muay-thai-icon.png" alt="Icone Muay Thai" loading="lazy" />
+          </div>
+          <h3>Muay Thai</h3>
+          <p>A arte marcial das oito armas. Socos, cotoveladas, joelhadas e chutes para defesa pessoal e competição.</p>
+        </div>
+
+        <div class="modal-card">
+          <div class="modal-icon">
+            <img src="images/boxing-icon.png" alt="Icone Box" loading="lazy" />
+          </div>
+          <h3>Box</h3>
+          <p>O esporte nobre. Técnica de socos, esquivas, defesa e condicionamento físico de alto nível.</p>
+        </div>
+
+        <div class="modal-card">
+          <div class="modal-icon">
+            <img src="images/kickboxing-icon.png" alt="Icone Kick Boxing" loading="lazy" />
+          </div>
+          <h3>Kick Boxing</h3>
+          <p>A combinação explosiva de boxe e chutes. Agilidade, potência e técnica em um só esporte.</p>
+        </div>
+
+        <div class="modal-card">
+          <div class="modal-icon">
+            <img src="images/mma-icon.png" alt="Icone MMA" loading="lazy" />
+          </div>
+          <h3>MMA</h3>
+          <p>Mixed Martial Arts. A fusão das melhores técnicas de combate em pé e no chão.</p>
+        </div>
+
+        <div class="modal-card">
+          <div class="modal-icon">
+            <img src="images/jiu-jitsu-icon.png" alt="Icone Jiu-Jitsu" loading="lazy" />
+          </div>
+          <h3>Jiu-Jitsu</h3>
+          <p>A arte suave. Raspagens, quedas e finalizações para vencer qualquer adversário no chão.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FRASE ===================== -->
+  <section class="quote-section">
+    <div class="quote-inner">
+      <span class="quote-mark">"</span>
+      <blockquote>
+        Ninguém baterá tão forte quanto a vida. Porém, não se trata de quão forte pode bater, se trata de quão forte pode ser atingido e continuar seguindo em frente. É assim que a vitória é conquistada.
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ===================== HORÁRIOS ===================== -->
+  <section id="horarios" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Planeje seu treino</span>
+        <h2>Horários</h2>
+        <p>Grade de aulas das nossas unidades</p>
+      </div>
+
+      <div class="units-tabs">
+        <button class="unit-tab active" data-unit="itaquera">📍 Itaquera (Principal)</button>
+        <button class="unit-tab" data-unit="savoy">📍 Savoy</button>
+      </div>
+
+      <div class="unit-panel active" id="panel-itaquera">
+        <p class="address-line">Rua Botuporã, 380 – Itaquera, São Paulo</p>
+        <div class="schedule-grid">
+
+          <div class="schedule-card">
+            <div class="schedule-day">Segunda · Quarta · Sexta</div>
+            <ul class="schedule-list">
+              <li>
+                <span class="sched-modality">Muay Thai / Boxe</span>
+                <span class="sched-times">7h · 8h · 9h · 15h · 16h · 19h · 20h</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="schedule-card">
+            <div class="schedule-day">Terça · Quinta</div>
+            <ul class="schedule-list">
+              <li>
+                <span class="sched-modality">Muay Thai / Boxe</span>
+                <span class="sched-times">7h · 15h · 16h · 20h</span>
+              </li>
+              <li>
+                <span class="sched-modality sched-kids">Muay Thai Kids</span>
+                <span class="sched-times">19h</span>
+              </li>
+              <li>
+                <span class="sched-modality">Jiu-Jitsu</span>
+                <span class="sched-times">21h</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="schedule-card">
+            <div class="schedule-day">Sábado</div>
+            <ul class="schedule-list">
+              <li>
+                <span class="sched-modality">Muay Thai</span>
+                <span class="sched-times">10h às 12h</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="schedule-card schedule-card--musculacao">
+            <div class="schedule-day">Musculação</div>
+            <ul class="schedule-list">
+              <li>
+                <span class="sched-modality">Segunda a Quinta</span>
+                <span class="sched-times">7h às 22h</span>
+              </li>
+              <li>
+                <span class="sched-modality">Sexta</span>
+                <span class="sched-times">7h às 21h</span>
+              </li>
+              <li>
+                <span class="sched-modality">Sábado</span>
+                <span class="sched-times">9h às 12h</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="unit-panel" id="panel-savoy">
+        <p class="address-line">Rua Vito Modesto Pedote, 213 – Savoy, São Paulo</p>
+        <div class="placeholder-box">
+          <div class="placeholder-icon">🕐</div>
+          <h4>Horários em breve</h4>
+          <p>A grade de aulas desta unidade será divulgada em breve.<br/>Entre em contato para mais informações.</p>
+          <a href="https://api.whatsapp.com/send?phone=5511982050051&text=O%20CT%20Rodrigo%20Maia%20Team%20agradece%20o%20contato.%20Assim%20que%20possível%20retornaremos%20o%20contato.%20" target="_blank" class="btn btn-primary btn-sm">Perguntar via WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROFESSORES ===================== -->
+  <section id="professores" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nossa equipe</span>
+        <h2>Professores</h2>
+        <p>Instrutores experientes e dedicados ao seu desenvolvimento</p>
+      </div>
+      <div class="placeholder-box">
+        <div class="placeholder-icon">👊</div>
+        <h4>Professores em breve</h4>
+        <p>Em breve apresentaremos nossa equipe de instrutores.<br/>Cada um com sua história, conquistas e dedicação ao esporte.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GRADUAÇÕES ===================== -->
+  <section id="graduacoes" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sua evolução</span>
+        <h2>Graduações</h2>
+        <p>Acompanhe sua jornada e progresso dentro do CT</p>
+      </div>
+
+      <div class="grad-tabs">
+        <button class="grad-tab active" data-grad="jiujitsu">Jiu-Jitsu</button>
+        <button class="grad-tab" data-grad="muaythai">Muay Thai</button>
+        <button class="grad-tab" data-grad="box">Box</button>
+        <button class="grad-tab" data-grad="kickboxing">Kick Boxing</button>
+        <button class="grad-tab" data-grad="mma">MMA</button>
+      </div>
+
+      <div class="grad-panel active" id="grad-jiujitsu">
+        <div class="belts-row">
+          <div class="belt" style="--c:#fff;">Branca</div>
+          <div class="belt" style="--c:#4a90d9;">Azul</div>
+          <div class="belt" style="--c:#8B4513;">Roxa</div>
+          <div class="belt" style="--c:#8B6914;">Marrom</div>
+          <div class="belt" style="--c:#111;">Preta</div>
+        </div>
+        <div class="placeholder-box mt-2">
+          <div class="placeholder-icon">🎽</div>
+          <h4>Critérios de graduação em breve</h4>
+          <p>Em breve publicaremos os requisitos e critérios para cada faixa.</p>
+        </div>
+      </div>
+
+      <div class="grad-panel" id="grad-muaythai">
+
+        <p class="grad-subtitle-label">Alunos — Khan 1 ao 10</p>
+        <div class="prajioud-grid">
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#ffffff;--c2:#ffffff;"></div>
+            <span class="prajioud-khan">1º Khan</span>
+            <span class="prajioud-name">Branca</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#f5c518;--c2:#f5c518;"></div>
+            <span class="prajioud-khan">2º Khan</span>
+            <span class="prajioud-name">Amarela</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#f5c518;--c2:#ffffff;"></div>
+            <span class="prajioud-khan">3º Khan</span>
+            <span class="prajioud-name">Amarela e Branca</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#2e7d32;--c2:#2e7d32;"></div>
+            <span class="prajioud-khan">4º Khan</span>
+            <span class="prajioud-name">Verde</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#2e7d32;--c2:#ffffff;"></div>
+            <span class="prajioud-khan">5º Khan</span>
+            <span class="prajioud-name">Verde e Branca</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#1565c0;--c2:#1565c0;"></div>
+            <span class="prajioud-khan">6º Khan</span>
+            <span class="prajioud-name">Azul</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#1565c0;--c2:#ffffff;"></div>
+            <span class="prajioud-khan">7º Khan</span>
+            <span class="prajioud-name">Azul e Branca</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#5d4037;--c2:#5d4037;"></div>
+            <span class="prajioud-khan">8º Khan</span>
+            <span class="prajioud-name">Marrom</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#5d4037;--c2:#ffffff;"></div>
+            <span class="prajioud-khan">9º Khan</span>
+            <span class="prajioud-name">Marrom e Branca</span>
+          </div>
+          <div class="prajioud-card">
+            <div class="prajioud-cord" style="--c1:#c62828;--c2:#c62828;"></div>
+            <span class="prajioud-khan">10º Khan</span>
+            <span class="prajioud-name">Vermelha</span>
+          </div>
+        </div>
+
+        <p class="grad-subtitle-label" style="margin-top:40px;">Instrutores — Khan 11 ao 13</p>
+        <div class="prajioud-grid prajioud-grid--instructor">
+          <div class="prajioud-card prajioud-card--highlight">
+            <div class="prajioud-cord" style="--c1:#c62828;--c2:#ffffff;"></div>
+            <span class="prajioud-khan">11º Khan</span>
+            <span class="prajioud-name">Vermelha e Branca</span>
+            <span class="prajioud-title">Puchuay Kru</span>
+          </div>
+          <div class="prajioud-card prajioud-card--highlight">
+            <div class="prajioud-cord" style="--c1:#c62828;--c2:#f5c518;"></div>
+            <span class="prajioud-khan">12º Khan</span>
+            <span class="prajioud-name">Vermelha e Amarela</span>
+            <span class="prajioud-title">Kru (Professor)</span>
+          </div>
+          <div class="prajioud-card prajioud-card--highlight">
+            <div class="prajioud-cord" style="--c1:#c62828;--c2:#b0bec5;"></div>
+            <span class="prajioud-khan">13º Khan</span>
+            <span class="prajioud-name">Vermelha e Prata</span>
+            <span class="prajioud-title">Kru Yai</span>
+          </div>
+        </div>
+
+        <p class="grad-subtitle-label" style="margin-top:40px;">Mestres — Mongkol</p>
+        <div class="prajioud-grid prajioud-grid--master">
+          <div class="prajioud-card prajioud-card--master">
+            <div class="prajioud-cord" style="--c1:#b0bec5;--c2:#b0bec5;"></div>
+            <span class="prajioud-khan">Mongkol 4</span>
+            <span class="prajioud-name">Prata</span>
+            <span class="prajioud-title">Ajahn (Mestre)</span>
+          </div>
+          <div class="prajioud-card prajioud-card--master">
+            <div class="prajioud-cord" style="--c1:#b0bec5;--c2:#ffd700;"></div>
+            <span class="prajioud-khan">Mongkol 5</span>
+            <span class="prajioud-name">Prata e Ouro</span>
+            <span class="prajioud-title">Puchuay Bramajahn</span>
+          </div>
+          <div class="prajioud-card prajioud-card--master">
+            <div class="prajioud-cord" style="--c1:#ffd700;--c2:#ffd700;"></div>
+            <span class="prajioud-khan">Mongkol 6+</span>
+            <span class="prajioud-name">Ouro</span>
+            <span class="prajioud-title">Bramajahn (Grão Mestre)</span>
+          </div>
+        </div>
+
+        <p class="grad-federation-note">Sistema Khan reconhecido pela <strong>CBMT – Confederação Brasileira de Muay Thai</strong>, filiada à IFMA e WMC.</p>
+
+      </div>
+
+      <div class="grad-panel" id="grad-box">
+        <div class="placeholder-box">
+          <div class="placeholder-icon">🥋</div>
+          <h4>Sistema de graduação em breve</h4>
+          <p>Em breve publicaremos os níveis e critérios de progressão no Box.</p>
+        </div>
+      </div>
+
+      <div class="grad-panel" id="grad-kickboxing">
+        <div class="placeholder-box">
+          <div class="placeholder-icon">🦵</div>
+          <h4>Sistema de graduação em breve</h4>
+          <p>Em breve publicaremos os níveis e critérios de progressão no Kick Boxing.</p>
+        </div>
+      </div>
+
+      <div class="grad-panel" id="grad-mma">
+        <div class="placeholder-box">
+          <div class="placeholder-icon">🏆</div>
+          <h4>Sistema de graduação em breve</h4>
+          <p>Em breve publicaremos os níveis e critérios de progressão no MMA.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== EVENTOS ===================== -->
+  <section id="eventos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fique por dentro</span>
+        <h2>Eventos</h2>
+        <p>Campeonatos, seminários e acontecimentos da equipe</p>
+      </div>
+      <div class="placeholder-box">
+        <div class="placeholder-icon">📅</div>
+        <h4>Nenhum evento agendado no momento</h4>
+        <p>Acompanhe nossas redes sociais para ficar por dentro dos próximos eventos,<br/>competições e seminários.</p>
+        <a href="https://www.instagram.com/rodrigo_maia_team/" target="_blank" class="btn btn-outline btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Ver Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VÍDEOS ===================== -->
+  <section id="videos" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nosso canal</span>
+        <h2>Vídeos</h2>
+        <p>Conteúdo exclusivo do nosso canal no YouTube</p>
+      </div>
+      <div class="videos-grid" id="videosGrid">
+        <!-- Placeholder videos - substituir pelos IDs reais do YouTube -->
+        <div class="video-placeholder">
+          <div class="placeholder-icon">▶</div>
+          <p>Vídeo em breve</p>
+        </div>
+        <div class="video-placeholder">
+          <div class="placeholder-icon">▶</div>
+          <p>Vídeo em breve</p>
+        </div>
+        <div class="video-placeholder">
+          <div class="placeholder-icon">▶</div>
+          <p>Vídeo em breve</p>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <a href="https://www.youtube.com/channel/UCCAquA5HumC84pw5d33DliA" target="_blank" class="btn btn-outline">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Ver todos os vídeos no YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TROFÉIS ===================== -->
+  <section id="trofeis" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nossas conquistas</span>
+        <h2>Troféis & Conquistas</h2>
+        <p>A história de vitórias construída pelo Rodrigo Maia Team</p>
+      </div>
+      <div class="placeholder-box">
+        <div class="placeholder-icon">🏆</div>
+        <h4>Galeria de conquistas em breve</h4>
+        <p>Em breve exibiremos os troféis e medalhas conquistados pelos nossos atletas<br/>em campeonatos regionais, estaduais e nacionais.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCALIZAÇÃO ===================== -->
+  <section id="localizacao" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Onde estamos</span>
+        <h2>Localização</h2>
+        <p>Duas unidades para melhor atender você</p>
+      </div>
+      <div class="maps-grid">
+
+        <div class="map-card">
+          <div class="map-label">
+            <span class="map-badge">Principal</span>
+            <h3>Itaquera</h3>
+            <p>Rua Botuporã, 380 – Itaquera, São Paulo – SP</p>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=Rua+Botupora+380+Itaquera+Sao+Paulo+SP&output=embed&hl=pt-BR&z=16"
+              allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Unidade Itaquera">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Rua+Botuporã+380+Itaquera+São+Paulo" target="_blank" class="btn btn-outline btn-sm mt-1">
+            Abrir no Google Maps
+          </a>
+        </div>
+
+        <div class="map-card">
+          <div class="map-label">
+            <span class="map-badge">Segunda Unidade</span>
+            <h3>Savoy</h3>
+            <p>Rua Vito Modesto Pedote, 213 – Savoy, São Paulo – SP</p>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=Rua+Vito+Modesto+Pedote+213+Savoy+Sao+Paulo+SP&output=embed&hl=pt-BR&z=16"
+              allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Unidade Savoy">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Rua+Vito+Modesto+Pedote+213+Savoy+São+Paulo" target="_blank" class="btn btn-outline btn-sm mt-1">
+            Abrir no Google Maps
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fale com a gente</span>
+        <h2>Contato</h2>
+        <p>Tire suas dúvidas e venha treinar com a gente</p>
+      </div>
+      <div class="contato-grid">
+
+        <a href="https://api.whatsapp.com/send?phone=5511982050051&text=O%20CT%20Rodrigo%20Maia%20Team%20agradece%20o%20contato.%20Assim%20que%20possível%20retornaremos%20o%20contato.%20" target="_blank" class="contato-card">
+          <div class="contato-icon green">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>(11) 98205-0051</p>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/rodrigo_maia_team/" target="_blank" class="contato-card">
+          <div class="contato-icon insta">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+          <div>
+            <h4>Instagram</h4>
+            <p>@rodrigo_maia_team</p>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/channel/UCCAquA5HumC84pw5d33DliA" target="_blank" class="contato-card">
+          <div class="contato-icon youtube">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </div>
+          <div>
+            <h4>YouTube</h4>
+            <p>Canal Rodrigo Maia Team</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="Logo" class="footer-logo" onerror="this.style.display='none'" />
+          <div>
+            <strong>Rodrigo Maia Team</strong>
+            <p>Muay Thai · Box · Kick Boxing · MMA · Jiu-Jitsu</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#modalidades">Modalidades</a>
+          <a href="#horarios">Horários</a>
+          <a href="#professores">Professores</a>
+          <a href="#eventos">Eventos</a>
+          <a href="#localizacao">Localização</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/rodrigo_maia_team/" target="_blank" aria-label="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UCCAquA5HumC84pw5d33DliA" target="_blank" aria-label="YouTube">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=5511982050051&text=O%20CT%20Rodrigo%20Maia%20Team%20agradece%20o%20contato.%20Assim%20que%20possível%20retornaremos%20o%20contato.%20" target="_blank" aria-label="WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Rodrigo Maia Team. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Flutuante -->
+  <a href="https://api.whatsapp.com/send?phone=5511982050051&text=O%20CT%20Rodrigo%20Maia%20Team%20agradece%20o%20contato.%20Assim%20que%20possível%20retornaremos%20o%20contato.%20"
+     target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>
